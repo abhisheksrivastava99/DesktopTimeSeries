@@ -1,0 +1,13 @@
+# Enhanced Time Series Analysis Desktop App Requirements
+
+# Core dependencies
+pandas>=1.5.0
+numpy>=1.21.0
+matplotlib>=3.5.0
+yfinance>=0.1.87
+statsmodels>=0.13.0
+
+# Optional but recommended for enhanced functionality
+seaborn>=0.11.0
+plotly>=5.0.0
+openpyxl>=3.0.9
